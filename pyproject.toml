@@ -39,7 +39,7 @@ Issues = "https://github.com/thehipsterciso/hc-assay/issues"
 dev = [
     "pytest>=8",
     "pytest-cov>=5",  # CI integration lane runs `pytest --cov` (#103)
-    "ruff>=0.6",
+    "ruff>=0.16.4",
     "mypy>=1.11",
 ]
 # Heavy backends for the reasoning seam — installed only where real LLM calls run.
