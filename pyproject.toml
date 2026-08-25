@@ -57,13 +57,13 @@ observability = [
     "mlflow>=3.1,<4",
 ]
 persistence = [
-    "langgraph>=1.2,<2",  # core — provides MemorySaver (declared, not left transitive)
+    "langgraph>=1.2.11,<2",  # core — provides MemorySaver (declared, not left transitive)
     "langgraph-checkpoint-postgres>=3.1,<4",
     "psycopg[binary,pool]>=3.2,<4",
     "qdrant-client>=1.9,<2",
 ]
 orchestration = [
-    "langgraph>=1.2,<2",
+    "langgraph>=1.2.11,<2",
 ]
 baseline = [
     "numpy>=1.26,<3",  # vectorized similarity at corpus scale (pure-Python fallback otherwise)
